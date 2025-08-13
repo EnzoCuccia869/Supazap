@@ -1,0 +1,23 @@
+create table contatos 
+(
+    id bigserial primary key,
+    nome text not null,
+    telefone varchar(15) not null
+);
+
+insert into contatos (nome, telefone) 
+values
+('João Silva', '559999999999'),
+('Maria Souza', '559888888888'),
+('Lucas Lima', '559777777777'),
+('Ana Oliveira', '5511999999999'),
+('Pedro Santos', '5521998888888'),
+('Juliana Costa', '5531997777777'),
+('Rafael Almeida', '5547996666666'),
+('Carla Pereira', '5511987654321'),
+('Bruno Rocha', '5521987654321'),
+('Fernanda Lima', '5531987654321');
+
+SELECT *
+FROM contatos
+ORDER BY id
